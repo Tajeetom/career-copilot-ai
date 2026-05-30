@@ -1,0 +1,1 @@
+# CareerCopilot AI backend package
