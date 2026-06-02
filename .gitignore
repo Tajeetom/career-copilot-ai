@@ -1,0 +1,53 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+*.egg
+.eggs/
+
+# ── Poetry ────────────────────────────────────────────────────────────────────
+# Keep poetry.lock in version control — uncomment to ignore
+# poetry.lock
+
+# ── Environment variables (secrets — never commit) ────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+frontend/.vite/
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Uploads / Temp ────────────────────────────────────────────────────────────
+/tmp/
+*.tmp
+*.log
+
+# ── Test / Coverage ───────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+# Keep Dockerfiles — they belong in the repo

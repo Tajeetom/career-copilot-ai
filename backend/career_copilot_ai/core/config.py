@@ -50,6 +50,13 @@ class Settings(BaseSettings):
     # Job sources config
     job_sources_config_path: str = "/config/job_sources.json"
 
+    # Anthropic (Claude) — for ATS scoring and CV optimization
+    anthropic_api_key: str = ""
+
+    # LinkedIn auto-apply credentials
+    linkedin_email: str = ""
+    linkedin_password: str = ""
+
     # Observability
     sentry_dsn: str | None = None
 

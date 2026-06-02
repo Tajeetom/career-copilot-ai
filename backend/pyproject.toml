@@ -16,7 +16,7 @@ sqlalchemy = "2.0.36"
 alembic = "1.13.2"
 psycopg = { version = "3.2.1", extras = ["binary"] }
 httpx = "0.27.2"
-tenacity = "9.0.0"
+tenacity = "^8.5.0"
 passlib = "1.7.4"
 bcrypt = "4.2.1"
 python-jose = "3.3.0"
@@ -31,11 +31,17 @@ chromadb = "0.5.23"
 transformers = "4.44.2"
 langgraph = "0.2.34"
 langchain = "0.3.7"
-langchain-community = "0.3.0"
+langchain-community = "^0.3.0"
 
 # Resume parsing
 pymupdf = "1.24.9"
 python-docx = "1.1.2"
+
+# AI — Claude API
+anthropic = ">=0.40.0"
+
+# Browser automation — auto-apply
+playwright = ">=1.45.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "8.3.3"
